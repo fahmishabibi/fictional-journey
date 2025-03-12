@@ -1,0 +1,9 @@
+
+/* Import base styles with root variables and element styles */
+@import './styles/base.css';
+
+/* Import animation keyframes */
+@import './styles/animations.css';
+
+/* Import utility classes */
+@import './styles/utilities.css';
